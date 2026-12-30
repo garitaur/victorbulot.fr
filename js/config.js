@@ -7,7 +7,7 @@
    Un lien laissé entre [crochets] affiche un rappel au lieu d'être cassé.
    ============================================================================ */
 const CONFIG = {
-  infos: { formation: "[BUT / ANNÉE]" },
+  infos: { formation: "développement, 1ère année" },
 
   liens: {
     webuleux: "https://webuleux.com",
@@ -37,7 +37,7 @@ const CONFIG = {
     { hash: "b0107fa", ref: "HEAD, main", msg: ["Mise en ligne de victorbulot.fr", "Mise en ligne de victorbulot.fr <ins>(ça marchait sur ma machine)</ins>"], detail: ["Vous êtes ici.", "Vous êtes ici. Désolé."] },
     { hash: "c0de404", msg: ["Centrage d'une div", "Centrage d'une div <s>final</s> <s>final v2</s> <ins>final v14</ins>"], detail: ["Un fichier modifié, une ligne ajoutée.", "Une ligne ajoutée, trois heures perdues."] },
     { hash: "5afe000", ref: "webuleux", branche: true, msg: ["Création de webuleux.com", "Création de webuleux.com <ins>le commit dont je suis fier</ins>"], detail: ["Sites web et solutions informatiques sur mesure pour les entreprises.", "Sites web et solutions sur mesure. Un vrai projet, avec de vrais boutons."] },
-    { hash: "acade01", msg: ["IUT de Paris - Rives de Seine", "IUT de Paris - Rives de Seine <ins>merge en cours, conflits nombreux</ins>"], detail: "Université Paris Cité. Formation : {formation}" },
+    { hash: "acade01", ref: "1ère année", msg: ["Formation de dev", "Formation de dev <ins>merge en cours, conflits nombreux</ins>"], detail: "IUT de Paris - Rives de Seine, Université Paris Cité." },
     { hash: "0000001", msg: ["Commit initial", "Commit initial <ins>aucun test</ins>"], detail: ["Aucune documentation retrouvée pour cette période.", "Le code d'origine n'est pas commenté."] },
   ],
 

@@ -85,8 +85,8 @@
   .ciel { position: absolute; inset: 0; overflow: hidden; border-radius: inherit; }
   .ciel canvas { width: 100%; height: 100%; display: block; }
   .service { border-top: 1px solid #2A2D38; padding: .85rem 0; }
-  .fusee { width: 46px; height: 62px; flex: none; }
-  .fusee .flamme { opacity: 0; transform-origin: 16px 31px; }
+  .fusee { width: 46px; height: 46px; flex: none; overflow: visible; }
+  .fusee .flamme { opacity: 0; transform-origin: 16px 23px; }
   .decollage .fusee { transition: translate 1.3s cubic-bezier(.6,0,.9,.4), rotate 1.3s; translate: 40px -900px; rotate: 6deg; }
   .decollage .fusee .flamme { opacity: 1; }
   .decollage .cabine { transition: translate 1.3s cubic-bezier(.6,0,.9,.4), opacity 1.1s; translate: 0 60px; opacity: .25; }
@@ -111,7 +111,8 @@
   .puce { font-family: var(--mono); font-size: .85rem; min-height: 40px; padding: .35rem .75rem; border: 1px solid #48616A; border-radius: 6px; }
   .puce:hover { background: #243840; }
 
-  /* Bouton rouge */
+  /* Bouton rouge. Sur mobile, le contact passe avant lui. */
+  @media (width < 64rem) { #interdit { order: 1; } #audit { order: 2; } }
   .rouge { width: 178px; height: 178px; border-radius: 50%; background: var(--rouge); color: #fff; font-size: 1.3rem; font-weight: 700; line-height: 1.15; padding: 1.5rem; box-shadow: 0 14px 0 #7C1B12, 0 14px 0 12px #0C1315, 0 30px 40px 8px #0007; transition: translate .12s, box-shadow .12s; }
   .rouge:hover { background: #DB3E30; }
   .rouge:active, .rouge[aria-disabled=true] { translate: 0 11px; box-shadow: 0 3px 0 #7C1B12, 0 3px 0 12px #0C1315, 0 16px 30px 8px #0007; }

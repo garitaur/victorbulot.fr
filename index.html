@@ -25,6 +25,12 @@
     <path fill="none" stroke="#10191B" stroke-width="1.500" stroke-linecap="round" d="M12 7c2.500 1.700 5.500 1.700 8 0M8.700 13c4.500 2.700 10 2.700 14.600 0"/>
     <ellipse cx="19" cy="23" rx="3.300" ry="5" transform="rotate(24 19 23)" fill="#10191B"/>
   </symbol>
+  <!-- Logo de webuleux.com -->
+  <symbol id="planete" viewBox="2 2 28 28">
+    <circle cx="16" cy="16" r="6" fill="currentColor"/>
+    <ellipse cx="16" cy="16" rx="13" ry="4.6" transform="rotate(-24 16 16)" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="1.2"/>
+    <circle cx="27.6" cy="10.6" r="1.8" fill="#F6DE8D"/>
+  </symbol>
 </svg>
 
 <a class="passe" href="#contenu">Aller au contenu</a>
@@ -74,7 +80,7 @@
         <p class="mt-5 max-w-[48ch] text-[#B7BBC8]" data-t="web.texte"></p>
         <div class="mt-9 flex items-center gap-5 lg:mt-auto">
           <a id="decoller" class="bouton plein" href="#"><span data-t="web.bouton" aria-live="polite"></span></a>
-          <svg class="fusee text-(--texte)" viewBox="0 0 32 44" aria-hidden="true"><path class="flamme" fill="#F6DE8D" d="M10 29c1 6 4 7 6 14 2-7 5-8 6-14z"/><use href="#bulot" width="32" height="32"/></svg>
+          <svg class="fusee text-(--texte)" viewBox="0 0 32 32" aria-hidden="true"><path class="flamme" fill="#F6DE8D" d="M10 21c1 6 4 7 6 14 2-7 5-8 6-14z"/><use href="#planete" width="32" height="32"/></svg>
         </div>
       </div>
       <ul id="services"></ul>
@@ -114,7 +120,7 @@
     <p class="postit pi-term" data-t="postit.term"></p>
   </section>
 
-  <section class="carte flex flex-col items-center justify-between gap-9 text-center lg:col-span-4" aria-labelledby="t-rouge">
+  <section id="interdit" class="carte flex flex-col items-center justify-between gap-9 text-center lg:col-span-4" aria-labelledby="t-rouge">
     <div><h2 id="t-rouge" data-t="rouge.titre"></h2><p class="doux mt-3" data-t="rouge.texte"></p></div>
     <button id="rouge" type="button" class="rouge" data-t="rouge.bouton"></button>
     <p class="doux text-sm"><span class="indice" tabindex="0" data-tip="tip.rouge" data-t="rouge.legende"></span></p>
