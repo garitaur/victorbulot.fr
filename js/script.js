@@ -60,7 +60,7 @@ function poserLien(a, cle) {
   const u = CONFIG.liens[cle];
   if (aRemplir(u)) {
     a.href = "#contact";
-    a.onclick = e => { e.preventDefault(); avis(`${NOMS[cle]} : à renseigner dans CONFIG.liens.${cle}. Le stagiaire est au courant.`); };
+    a.onclick = e => { e.preventDefault(); avis(`${NOMS[cle]} : à renseigner dans CONFIG.liens.${cle}.`); };
   } else if (cle === "email") a.href = "mailto:" + u;
   else { a.href = u; a.target = "_blank"; a.rel = "noopener"; }
 }
@@ -561,7 +561,7 @@ $("#telecharger").onclick = async () => {
   setTimeout(() => URL.revokeObjectURL(a.href), 5000);
 };
 let touches = 0, dernierTap = 0;
-$("#nom").addEventListener("click", e => { touches = e.timeStamp - dernierTap < 600 ? touches + 1 : 1; dernierTap = e.timeStamp; if (touches === 3) { touches = 0; ouvrirDiplome(); } });
+$("#nom").addEventListener("click", e => { touches = e.timeStamp - dernierTap < 1000 ? touches + 1 : 1; dernierTap = e.timeStamp; if (touches === 3) { touches = 0; ouvrirDiplome(); } });
 const KONAMI = "ArrowUp ArrowUp ArrowDown ArrowDown ArrowLeft ArrowRight ArrowLeft ArrowRight b a";
 let frappes = [];
 addEventListener("keydown", e => { frappes = [...frappes, e.key.length === 1 ? e.key.toLowerCase() : e.key].slice(-10); if (frappes.join(" ") === KONAMI) { e.preventDefault(); ouvrirDiplome(); } });
@@ -612,7 +612,7 @@ function deliberer() {
 $("#deliberer").textContent = t("audit.deliberer"); $("#copier").textContent = t("audit.copier");
 $("#deliberer").onclick = deliberer;
 $("#copier").onclick = async () => {
-  const texte = `BULOT Studio, audit du visiteur\n${resume()}\n${etat.secrets.size}/${TOTAL} secrets trouvés sur victorbulot.fr`;
+  const texte = `victorbulot.fr, audit du visiteur\n${resume()}\n${etat.secrets.size}/${TOTAL} secrets trouvés sur victorbulot.fr`;
   try { await navigator.clipboard.writeText(texte); }
   catch {
     const z = el("textarea", "fixed top-0 opacity-0"); z.value = texte; document.body.append(z); z.select();
@@ -638,4 +638,4 @@ function verifierHeure() {
 verifierHeure();
 document.fonts.ready.then(replacerFuyant);
 setInterval(() => { if (document.hidden) return; etat.secondes++; afficherAudit(); verifierHeure(); }, 1000);
-console.log("%c      /\\\n     /~~\\\n    /~~~~\\\n   (~~~~~~)\n    \\__(_)/   BULOT Studio\n\n%c" + CONFIG.console, "color:#b8962e;font-weight:bold;font-family:monospace", "font-size:13px");
+console.log("%c      /\\\n     /~~\\\n    /~~~~\\\n   (~~~~~~)\n    \\__(_)/   Victor BULOT\n\n%c" + CONFIG.console, "color:#b8962e;font-weight:bold;font-family:monospace", "font-size:13px");

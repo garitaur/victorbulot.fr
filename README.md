@@ -1,6 +1,6 @@
 # victorbulot.fr
 
-Site personnel de Victor BULOT, et siège social de BULOT Studio.
+Site personnel de Victor BULOT, créateur de [webuleux.com](https://webuleux.com).
 
 HTML, Tailwind CSS et JavaScript vanilla, sans étape de build : ouvrir `index.html` suffit.
 

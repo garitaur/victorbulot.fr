@@ -43,14 +43,14 @@ const CONFIG = {
 
   textes: {
     "hero.badge": ["Disponible pour un stage, un projet ou un café gratuit", "Disponible pour un stage, un projet ou un café gratuit <ins>surtout le café</ins>", "Disponible pour un stage, un projet ou un café gratuit. Demain."],
-    "hero.titre": ["une agence à lui tout seul.", "<s>une agence</s> un étudiant <ins>avec un nom de domaine</ins>", "une agence qui devrait dormir."],
+    "hero.titre": ["créateur de webuleux.", "<s>mollusque</s> créateur de webuleux <ins>oui, c'est mon vrai nom</ins>", "créateur de webuleux, et il devrait dormir."],
     "hero.bio": [
-      "BULOT Studio conçoit des sites et des outils numériques sur mesure. L'équipe réunit un PDG, un designer, un développeur et un stagiaire. Elle tient sur une seule chaise.",
-      "Le PDG, le designer, le développeur et le stagiaire, c'est moi. Les réunions sont courtes. Mais j'ai vraiment créé webuleux.com, et là, je ne plaisante pas.",
-      "BULOT Studio conçoit des sites et des outils numériques sur… <em>*bâille*</em> …mesure. Toute l'équipe dort, sauf celui qui a écrit cette phrase."],
+      "Avec webuleux.com, je conçois des sites web et des solutions informatiques sur mesure pour les entreprises. Bulot est mon nom de famille. Le coquillage s'est imposé tout seul.",
+      "Je m'appelle vraiment Bulot. Toutes les blagues ont déjà été faites, alors j'en ai fait un site. Webuleux, en revanche, c'est sérieux.",
+      "Avec webuleux.com, je conçois des sites web et des solutions informatiques sur… <em>*bâille*</em> …mesure. Même le bulot dort."],
     "hero.voir": ["Découvrir webuleux.com", "Voir mon vrai projet"],
-    "hero.contact": ["Contacter le studio", "M'écrire"],
-    "hero.figure": ["Fig. 1. Le fondateur, vue de profil.", "Fig. 1. Moi, un lundi matin.", "Fig. 1. Le fondateur, en veille prolongée."],
+    "hero.contact": ["Me contacter", "M'écrire"],
+    "hero.figure": ["Fig. 1. Un bulot. Aucun lien de parenté établi.", "Fig. 1. Moi, un lundi matin.", "Fig. 1. Un bulot, en veille prolongée."],
     "tip.figure": ["Buccinum undatum. Passez le curseur dessus : il apprécie d'être consulté.", "C'est un vrai bulot en 3D. Personne ne me l'avait demandé."],
 
     "web.slogan": "Votre prochain univers numérique commence ici.",
@@ -64,11 +64,11 @@ const CONFIG = {
     "stats.titre": ["Chiffres clés", "Chiffres <s>clés</s> <ins>inventés</ins>"],
     "stats.intro": ["Absolument non vérifiés", "Absolument non vérifiés, et fiers de l'être", "Absolument non vérifiés, surtout celui du café"],
     "stats.charge": "Invention des chiffres en cours…",
-    "stats.source": ["Source : le studio, interrogé par lui-même.", "Source : confiance."],
+    "stats.source": ["Source : l'auteur, interrogé par lui-même.", "Source : confiance."],
     "tip.stats": ["Un cabinet indépendant a refusé de se prononcer.", "J'ai demandé au bulot. Il n'a pas nié."],
 
-    "term.titre": ["Service client", "Mon terminal <ins>enfin chez moi</ins>"],
-    "term.intro": ["Nos conseillers sont remplacés par une invite de commande. L'attente est nulle, l'aide aussi.", "Tapez une commande, ou touchez-en une. Il y a des choses cachées, je ne dirai pas lesquelles.", "Le service client dort. Le terminal, lui, ne dort jamais."],
+    "term.titre": ["Terminal", "Mon terminal <ins>enfin chez moi</ins>"],
+    "term.intro": ["Posez vos questions à une invite de commande. L'attente est nulle, l'aide aussi.", "Tapez une commande, ou touchez-en une. Il y a des choses cachées, je ne dirai pas lesquelles.", "Tout le monde dort. Le terminal, lui, ne dort jamais."],
 
     "rouge.titre": ["Un bouton", "Le bouton"],
     "rouge.texte": ["Installé par erreur, conservé par prudence.", "Je sais déjà ce que vous allez faire."],
@@ -77,7 +77,7 @@ const CONFIG = {
     "tip.rouge": ["La consigne tient en trois mots. Ils sont écrits sur le bouton.", "Personne n'a jamais respecté cette consigne. Moi non plus."],
 
     "contact.titre": ["Parlons de votre projet.", "Écrivez-moi. <ins>s'il vous plaît</ins>", "Parlons-en demain."],
-    "contact.texte": ["Pour un stage, un projet ou un café, votre message sera lu par l'ensemble de la direction.", "Pour un stage, un projet ou un café. L'ensemble de la direction, c'est moi, et j'aime bien le café."],
+    "contact.texte": ["Pour un stage, un projet ou un café, votre message sera lu en entier, signature comprise.", "Pour un stage, un projet ou un café. C'est moi qui réponds, et j'aime bien le café."],
     "contact.vrai": "Contact (rémunéré)",
     "contact.fuyant": "Me contacter pour un projet non rémunéré",
     "contact.capitule": "Bon. D'accord.",
@@ -92,13 +92,13 @@ const CONFIG = {
     "audit.copier": "Copier mon résultat",
     "audit.copie": "Résultat copié",
 
-    "pied.bulot": ["© {annee} BULOT Studio. Aucun bulot n'a été maltraité pendant le développement. L'un d'eux a été promu PDG.", "© {annee} BULOT Studio, c'est-à-dire moi. Aucun bulot n'a été maltraité. J'ai été un peu fatigué."],
-    "pied.siege": ["Siège social : une chaise.", "Siège social : une chaise. Elle grince."],
-    "pied.cookies": ["Ce site ne dépose aucun cookie. Le stagiaire les a mangés.", "Ce site ne dépose aucun cookie. Je les ai mangés."],
+    "pied.bulot": ["© {annee} Victor BULOT. Aucun bulot n'a été maltraité pendant le développement. L'un d'eux a obtenu le rôle principal.", "© {annee} Victor BULOT. Aucun bulot n'a été maltraité, à part moi, vers 3h du matin."],
+    "pied.siege": ["Conçu assis.", "Conçu assis, sur une chaise qui grince."],
+    "pied.cookies": ["Ce site ne dépose aucun cookie. Le bulot les a mangés.", "Ce site ne dépose aucun cookie. Je les ai mangés."],
     "pied.plan": "Plan du site",
     "tip.plan": ["Vous êtes en bas. Le reste est au-dessus.", "Il y a une page. Vous y êtes."],
 
-    "postit.hero": "À faire : recruter des collègues",
+    "postit.hero": "ne pas confondre avec le fruit de mer",
     "postit.web": "Celui-là est sérieux, promis",
     "postit.git": "git push --force et on n'en parle plus",
     "postit.stat": "arrondi au hasard supérieur",
@@ -126,7 +126,7 @@ const CONFIG = {
 
   fuite: {
     maximum: 8,
-    phrases: ["Raté.", "Il a vu votre budget.", "Il est stagiaire, pas bénévole.", "Il propose de la visibilité en échange.", "Vous insistez. Lui aussi.", "Il commence à fatiguer.", "Encore un effort, il n'a plus de souffle."],
+    phrases: ["Raté.", "Il a vu votre budget.", "Il a un loyer, comme tout le monde.", "Il propose de la visibilité en échange.", "Vous insistez. Lui aussi.", "Il commence à fatiguer.", "Encore un effort, il n'a plus de souffle."],
     capitulation: "Vous avez gagné, il travaillera gratuitement. La gratuité est sur devis.",
     apres: "Demande enregistrée. Délai estimé : jamais.",
   },
@@ -164,9 +164,9 @@ const CONFIG = {
       help: "cette liste", coffee: "préparer un café", secret: "rien du tout", webuleux: "le vrai projet", iut: "les études",
       "sudo hire victor": "procédure de recrutement", "3h": "changer l'heure, pas la fatigue", audit: "votre bulletin", clear: "faire comme si de rien n'était",
     },
-    bienvenue: ["BULOT Studio, service client. Tapez help pour obtenir de l'aide.", "Salut. Tapez help. Ou n'importe quoi, je réponds quand même.", "Il est tard. Tapez help, mais doucement."],
+    bienvenue: ["Terminal de Victor BULOT. Tapez help pour obtenir de l'aide.", "Salut. Tapez help. Ou n'importe quoi, je réponds quand même.", "Il est tard. Tapez help, mais doucement."],
     coffee: ["   ) )\n  ( (\n ______\n|      |]\n \\____/\n\nErreur 418 : je suis un bulot. Le café est servi quand même.", "Deuxième café. Votre cœur a demandé un droit de réponse.", "Troisième café. Le terminal voit des couleurs."],
-    secret: "Il n'y a pas de secret.\n\nBon. BULOT Studio n'a qu'un seul employé. Ne le répétez pas, surtout pas à lui.",
+    secret: "Il n'y a pas de secret.\n\nBon. Le bulot en 3D n'est pas de ma famille. Ne le répétez pas, il y croit.",
     webuleux: "webuleux.com, créé par Victor BULOT.\nCréation et refonte, outils personnalisés, automatisation, hébergement et noms de domaine, maintenance, sécurité, SEO et performance.\n« Votre prochain univers numérique commence ici. »",
     iut: "IUT de Paris - Rives de Seine, Université Paris Cité.\nFormation : {formation}\nStatut : en vie. Un diplôme en atteste, il se cache derrière mon nom, tout en haut.",
     embauche: ["[sudo] mot de passe du recruteur : ********", "Vérification des références… le bulot confirme.", "Négociation du salaire… le bulot tousse.", "Installation de victor (1/1)… terminé.", "Victor est prêt. Il manque juste votre message :"],
@@ -174,7 +174,7 @@ const CONFIG = {
     nuitOff: "Lumière rallumée. Tout le monde plisse les yeux.",
     audit: "Votre bulletin est tamponné, en bas de page.",
     inconnu: [
-      "« {cmd} » : commande inconnue. Le stagiaire a été prévenu. C'est moi.",
+      "« {cmd} » : commande inconnue. Le responsable a été prévenu. C'est moi.",
       "« {cmd} » n'existe pas, mais c'est une bonne idée. Je la facturerai.",
       "« {cmd} » ? J'ai demandé au bulot. Il s'est rétracté.",
       "Aucun résultat pour « {cmd} ». Avez-vous essayé de centrer une div ?",
@@ -184,7 +184,7 @@ const CONFIG = {
   diplome: {
     fichier: "diplome-bulot.png",
     telecharger: "Télécharger le diplôme", charge: "Séchage de l'encre…", fermer: "Fermer",
-    entete: "BULOT Studio, établissement reconnu par lui-même",
+    entete: "Université libre du Bulot, établissement reconnu par lui-même",
     titre: "Diplôme de survie", decerne: "décerné sans délibération à", nom: "Victor BULOT",
     exploit: "A survécu à l'IUT Rives de Seine",
     mention: "avec la mention « Encore debout », option café",
