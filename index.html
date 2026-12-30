@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Victor BULOT | BULOT Studio</title>
+<meta name="description" content="Victor BULOT, créateur de webuleux.com : sites web et solutions informatiques sur mesure pour les entreprises. Disponible pour un stage, un projet ou un café gratuit.">
+<meta name="theme-color" content="#10191B">
+<meta property="og:title" content="Victor BULOT | BULOT Studio">
+<meta property="og:description" content="Une agence de design très prestigieuse. Elle compte un employé.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://victorbulot.fr/">
+<link rel="canonical" href="https://victorbulot.fr/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23F6DE8D' d='M16 1.5c3 1 4.500 3 4 5.500 3 1 4.200 3.200 3.300 6 3.700 1.700 5.200 5 4 9.200C26 27.500 22 30.500 16 30.500S6 27.500 4.700 22.200c-1.200-4.200.3-7.500 4-9.200-.9-2.800.3-5 3.300-6-.5-2.500 1-4.500 4-5.500z'/%3E%3C/svg%3E">
+
+<!-- Tailwind CSS v4 compilé. Pour utiliser une classe absente de css/tailwind.css, ajoutez pendant le développement :
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+<link rel="stylesheet" href="css/tailwind.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" class="absolute" aria-hidden="true">
+  <symbol id="bulot" viewBox="0 0 32 32">
+    <path fill="currentColor" d="M16 1.500c3 1 4.500 3 4 5.500 3 1 4.200 3.200 3.300 6 3.700 1.700 5.200 5 4 9.200C26 27.500 22 30.500 16 30.500S6 27.500 4.700 22.200c-1.200-4.200.3-7.500 4-9.200-.9-2.800.3-5 3.300-6-.5-2.500 1-4.500 4-5.500z"/>
+    <path fill="none" stroke="#10191B" stroke-width="1.500" stroke-linecap="round" d="M12 7c2.500 1.700 5.500 1.700 8 0M8.700 13c4.500 2.700 10 2.700 14.600 0"/>
+    <ellipse cx="19" cy="23" rx="3.300" ry="5" transform="rotate(24 19 23)" fill="#10191B"/>
+  </symbol>
+</svg>
+
+<a class="passe" href="#contenu">Aller au contenu</a>
+
+<header class="sticky top-0 z-50 border-b border-(--ligne) bg-(--fond)">
+  <div class="mx-auto flex max-w-[1240px] items-center gap-2.5 px-4 py-3 sm:gap-5 sm:px-6">
+    <a href="#contenu" class="mr-auto flex min-h-11 items-center gap-2 font-semibold" aria-label="BULOT Studio, haut de page">
+      <svg class="size-7 text-(--mayo)" aria-hidden="true"><use href="#bulot"/></svg>
+      <span class="max-sm:hidden">BULOT Studio</span>
+    </a>
+    <button id="mode" type="button" role="switch" aria-checked="false" aria-label="Mode Réel" class="flex min-h-11 items-center gap-1.5 text-xs sm:gap-2 sm:text-sm">
+      <span class="cote cote-r"><span class="max-md:hidden">Mode </span>Recruteur</span><span class="rail"></span><span class="cote cote-v"><span class="max-md:hidden">Mode </span>Réel</span>
+    </button>
+    <button id="son" type="button" aria-pressed="false" class="min-h-11 text-sm whitespace-nowrap max-md:text-xs"></button>
+    <a href="#succes" class="flex min-h-11 items-center text-sm tabular-nums"><span id="compteur">0/7</span><span class="max-md:sr-only">&nbsp;secrets trouvés</span></a>
+  </div>
+  <button id="lumiere" type="button" hidden class="block w-full bg-(--mayo) px-4 py-2 text-sm font-semibold text-(--encre)" data-t="nuit.eteindre"></button>
+</header>
+
+<noscript><p class="mx-auto max-w-2xl p-6">Victor BULOT, créateur de <a class="lien" href="https://webuleux.com">webuleux.com</a> : sites web et solutions informatiques sur mesure pour les entreprises. Le reste de cette page a besoin de JavaScript, comme son auteur a besoin de café.</p></noscript>
+
+<main id="contenu" class="mx-auto grid max-w-[1240px] grid-cols-1 gap-4 px-4 py-6 sm:px-6 lg:grid-cols-12 lg:gap-5 lg:py-10">
+
+  <!-- 1. Hero -->
+  <section class="carte flex flex-col justify-between gap-10 lg:col-span-8 lg:min-h-[600px]" data-relief aria-labelledby="titre">
+    <p class="flex items-center gap-3 text-[.95rem]"><svg class="size-5 shrink-0 text-(--mayo)" aria-hidden="true"><use href="#bulot"/></svg><span data-t="hero.badge"></span></p>
+    <div class="[container-type:inline-size]">
+      <h1 id="titre" class="text-[clamp(2.1rem,10.200cqi,5rem)]"><span id="nom" class="nom">Victor BULOT,</span><br><span data-t="hero.titre"></span></h1>
+      <p class="doux mt-7 max-w-[56ch] text-lg" data-t="hero.bio"></p>
+      <div class="mt-8 flex flex-wrap gap-3"><a class="bouton plein" href="#webuleux" data-t="hero.voir"></a><a class="bouton contour" href="#contact" data-t="hero.contact"></a></div>
+    </div>
+    <p class="postit pi-hero" data-t="postit.hero"></p>
+  </section>
+
+  <figure class="carte flex flex-col lg:col-span-4" data-relief>
+    <canvas id="coquille" class="h-[330px] w-full lg:h-auto lg:min-h-0 lg:flex-1" role="img" aria-label="Un bulot en trois dimensions, couleur mayonnaise, qui tourne lentement sur lui-même"></canvas>
+    <figcaption class="mt-4 text-[.95rem]"><span class="indice" tabindex="0" data-tip="tip.figure" data-t="hero.figure"></span></figcaption>
+  </figure>
+
+  <!-- 2. webuleux.com -->
+  <section id="webuleux" class="carte espace lg:col-span-12" aria-labelledby="t-web">
+    <div class="ciel"><canvas id="ciel" aria-hidden="true"></canvas></div>
+    <div class="cabine relative grid gap-10 lg:grid-cols-2 lg:gap-16 lg:py-6">
+      <div class="flex flex-col items-start">
+        <h2 id="t-web" class="text-[clamp(2.3rem,6vw,4.6rem)]">webuleux.com</h2>
+        <p class="mt-5 max-w-[22ch] text-2xl leading-snug font-medium text-(--mayo)" data-t="web.slogan"></p>
+        <p class="mt-5 max-w-[48ch] text-[#B7BBC8]" data-t="web.texte"></p>
+        <div class="mt-9 flex items-center gap-5 lg:mt-auto">
+          <a id="decoller" class="bouton plein" href="#"><span data-t="web.bouton" aria-live="polite"></span></a>
+          <svg class="fusee text-(--texte)" viewBox="0 0 32 44" aria-hidden="true"><path class="flamme" fill="#F6DE8D" d="M10 29c1 6 4 7 6 14 2-7 5-8 6-14z"/><use href="#bulot" width="32" height="32"/></svg>
+        </div>
+      </div>
+      <ul id="services"></ul>
+    </div>
+    <p class="postit pi-web" data-t="postit.web"></p>
+  </section>
+
+  <!-- 3. Parcours -->
+  <section id="parcours" class="carte lg:col-span-7" data-relief aria-labelledby="t-git">
+    <h2 id="t-git" data-t="git.titre"></h2>
+    <p class="doux mt-3 mb-9" data-t="git.intro"></p>
+    <ol id="commits"></ol>
+    <p class="postit pi-git" data-t="postit.git"></p>
+  </section>
+
+  <!-- 4. Stats -->
+  <section id="stats" class="carte flex flex-col lg:col-span-5" data-relief aria-labelledby="t-stat">
+    <h2 id="t-stat" data-t="stats.titre"></h2>
+    <p class="doux mt-3"><span class="indice" tabindex="0" data-tip="tip.stats" data-t="stats.intro"></span></p>
+    <dl id="chiffres" class="my-9 grid gap-7"></dl>
+    <p id="source" class="doux mt-auto text-sm"></p>
+    <p class="postit pi-stat" data-t="postit.stat"></p>
+  </section>
+
+  <!-- 5. Terminal -->
+  <section id="terminal" class="carte lg:col-span-8" aria-labelledby="t-term">
+    <h2 id="t-term" data-t="term.titre"></h2>
+    <p class="doux mt-3 mb-6 max-w-[52ch]" data-t="term.intro"></p>
+    <div class="ecran">
+      <div id="sortie" role="log" aria-label="Sortie du terminal" tabindex="0"></div>
+      <form id="invite" class="invite flex items-center gap-2 border-t border-(--ligne) px-4 py-3">
+        <label for="saisie" class="shrink-0 text-(--mayo)"><span class="sr-only">Commande pour </span>bulot $</label>
+        <input id="saisie" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="send">
+      </form>
+    </div>
+    <div id="puces" class="mt-4 flex flex-wrap gap-2" role="group" aria-label="Commandes à toucher"></div>
+    <p class="postit pi-term" data-t="postit.term"></p>
+  </section>
+
+  <section class="carte flex flex-col items-center justify-between gap-9 text-center lg:col-span-4" aria-labelledby="t-rouge">
+    <div><h2 id="t-rouge" data-t="rouge.titre"></h2><p class="doux mt-3" data-t="rouge.texte"></p></div>
+    <button id="rouge" type="button" class="rouge" data-t="rouge.bouton"></button>
+    <p class="doux text-sm"><span class="indice" tabindex="0" data-tip="tip.rouge" data-t="rouge.legende"></span></p>
+  </section>
+
+  <!-- 6. Contact -->
+  <section id="contact" class="carte grid gap-10 lg:col-span-12 lg:grid-cols-2 lg:gap-14" aria-labelledby="t-contact">
+    <div class="flex flex-col items-start">
+      <h2 id="t-contact" data-t="contact.titre"></h2>
+      <p class="doux mt-4 max-w-[46ch] text-lg" data-t="contact.texte"></p>
+      <a id="remunere" class="bouton plein mt-8" data-lien="email" data-t="contact.vrai"></a>
+      <ul id="liens" class="mt-9 grid gap-2"></ul>
+    </div>
+    <div>
+      <div id="zone"><button id="fuyant" type="button" class="bouton contour bg-(--carte)" data-t="contact.fuyant"></button></div>
+      <p id="tentatives" class="mt-3 min-h-[3.2em]" aria-live="polite"></p>
+    </div>
+    <p class="postit pi-contact" data-t="postit.contact"></p>
+  </section>
+
+  <!-- 7. Audit inversé -->
+  <section id="audit" class="carte bulletin lg:col-span-12" aria-labelledby="t-audit">
+    <div class="grid gap-6 lg:grid-cols-[1.4fr_1fr] lg:items-end">
+      <h2 id="t-audit" class="text-[clamp(2rem,5vw,3.900rem)]" data-t="audit.titre"></h2>
+      <p class="max-w-[44ch]" data-t="audit.intro"></p>
+    </div>
+    <div id="matieres" class="mt-9 border-b border-[#1B242055]"></div>
+    <div class="mt-7 grid items-center gap-7 md:grid-cols-[1fr_auto]">
+      <div aria-live="polite">
+        <p id="verdict" class="max-w-[52ch] text-xl leading-snug font-medium"></p>
+      </div>
+      <p id="moyenne" class="tampon justify-self-start text-3xl" hidden></p>
+    </div>
+    <div class="mt-7 flex flex-wrap items-center gap-3">
+      <button id="deliberer" type="button" class="bouton bg-(--encre) text-(--texte)"></button>
+      <button id="copier" type="button" class="bouton border border-(--encre)" hidden></button>
+    </div>
+    <p class="mt-5 text-sm" data-t="audit.vie"></p>
+    <h3 id="succes" class="mt-12 mb-4 text-xl font-semibold"><span id="compteur2"></span></h3>
+    <ul id="badges" class="grid gap-2 sm:grid-cols-2 lg:grid-cols-4"></ul>
+    <p class="postit pi-audit" data-t="postit.audit"></p>
+  </section>
+</main>
+
+<footer class="mx-auto grid max-w-[1240px] gap-3 px-6 pt-8 pb-16 text-[.95rem] md:grid-cols-[1.4fr_1fr]">
+  <p class="max-w-[52ch]" data-t="pied.bulot"></p>
+  <p class="doux md:text-right" data-t="pied.siege"></p>
+  <p class="doux max-w-[52ch]" data-t="pied.cookies"></p>
+  <p class="doux md:text-right"><span class="indice" tabindex="0" data-tip="tip.plan" data-t="pied.plan"></span></p>
+</footer>
+
+<div id="lampe" hidden></div>
+<div id="dormeur" hidden aria-hidden="true"><svg class="size-6 rotate-90 text-(--mayo)"><use href="#bulot"/></svg><span>z z z</span></div>
+<aside id="insomnie" hidden aria-label="Message de 3h du matin" class="fixed bottom-4 left-4 z-70 w-[min(340px,calc(100vw-32px))] rounded-lg bg-(--texte) p-5 text-(--encre) shadow-2xl">
+  <p id="question" class="text-lg font-semibold" aria-live="polite"></p>
+  <div id="reponses" class="mt-4 flex flex-wrap gap-2"></div>
+</aside>
+<div id="avis" class="pointer-events-none fixed top-32 right-4 left-4 z-85 ml-auto grid max-w-sm gap-2" role="status"></div>
+<div id="bulle" role="tooltip" hidden></div>
+
+<dialog id="diplome" aria-label="Diplôme parodique">
+  <canvas id="parchemin" width="1600" height="1130" class="h-auto w-full" role="img"></canvas>
+  <div class="mt-4 flex flex-wrap justify-end gap-3"><button id="fermer" type="button" class="bouton contour"></button><button id="telecharger" type="button" class="bouton plein"></button></div>
+</dialog>
+
+<script src="js/config.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
